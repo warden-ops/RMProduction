@@ -1,12 +1,20 @@
 # Roy Marketing
 
-> Firme de marketing immobilier. Sites web, référencement Google et IA, CRM, publicité, contenu et image de marque pour courtiers, équipes et agences immobilières, au Québec, au Canada et aux États-Unis.
+> Firme de marketing. Sites web, référencement Google et IA, CRM, publicité, contenu et image de marque pour entreprises B2B et de services, au Québec, au Canada et aux États-Unis.
 
-Roy Marketing Inc. travaille exclusivement en immobilier. Objectif : que le nom de nos clients apparaisse quand un vendeur demande à Google ou à une IA quel courtier choisir. Nous travaillons avec le CRM que le courtier utilise déjà. 100+ courtiers accompagnés. Fondateur et président : Alexandre Roy. Contact : 819-201-9042, info@roymarketing.ca.
+Roy Marketing Inc. accompagne la construction, le transport, l’industrie, les entreprises de services, les agences de voyages et l’immobilier. Objectif : que le nom de nos clients apparaisse quand un client demande à Google ou à une IA quelle entreprise choisir. Nous travaillons avec le CRM que l’entreprise utilise déjà. Fondateur et président : Alexandre Roy. Contact : 819-201-9042, info@roymarketing.ca.
 
 Aucune garantie de classement : personne ne contrôle les résultats de Google ni les réponses des IA. Nous travaillons sur ce qui les influence : le site, la fiche Google, la cohérence des informations et la qualité du contenu.
 
-## Services
+## Secteurs
+- [Marketing pour entreprises de construction](https://roymarketing.ca/construction/): Référencement Google et IA, site web, CRM et publicité pour entrepreneurs en construction, rénovation et métiers spécialisés. Au Québec, au Canada et aux États-Unis.
+- [Marketing pour entreprises de transport](https://roymarketing.ca/transport/): Référencement Google et IA, site web, CRM et publicité pour transporteurs, logistique et services de transport. Au Québec, au Canada et aux États-Unis.
+- [Marketing industriel pour fabricants et fournisseurs](https://roymarketing.ca/marketing-industriel/): Référencement Google et IA, site web, CRM et contenu pour fabricants, usinage, fournisseurs industriels et entreprises B2B. Au Québec, au Canada et aux États-Unis.
+- [Marketing pour entreprises de services](https://roymarketing.ca/entreprises-de-services/): Référencement Google et IA, site web, CRM et publicité pour entreprises de services B2B et professionnels. Au Québec, au Canada et aux États-Unis.
+- [Marketing pour agences de voyages](https://roymarketing.ca/agences-de-voyages/): Référencement Google et IA, site web, CRM et contenu pour agences de voyages et conseillers. Au Québec, au Canada et aux États-Unis.
+- [Marketing immobilier pour courtiers](https://roymarketing.ca/immobilier/): Sites web, référencement Google et IA, CRM, publicité, contenu et image de marque pour courtiers, équipes et agences immobilières. Au Québec, au Canada et aux États-Unis.
+
+## Services immobiliers
 - [Référencement Google et IA pour courtiers](https://roymarketing.ca/referencement-google-ia/): Référencement Google et IA pour courtiers : SEO, fiche Google, carte, données structurées et contenu clair pour être cité par ChatGPT, Gemini, Perplexity.
 - [Site web pour courtier immobilier, bilingue](https://roymarketing.ca/site-web-courtier-immobilier/): Site web pour courtier immobilier : rapide, à votre image, avec inscriptions, pages de secteur et demande d’estimation reliée au CRM. Français, anglais.
 - [CRM et suivi automatisé pour courtiers](https://roymarketing.ca/crm-courtier-immobilier/): CRM pour courtier immobilier : on travaille avec tous les CRM. Pipelines vendeur et acheteur, relances texto et courriel, rendez-vous en ligne, formation.
@@ -15,10 +23,39 @@ Aucune garantie de classement : personne ne contrôle les résultats de Google n
 - [Image de marque pour courtier immobilier](https://roymarketing.ca/image-de-marque-courtier-immobilier/): Image de marque pour courtier immobilier : logo, couleurs, typographie et gabarits cohérents sur votre site, vos réseaux, vos annonces et vos documents.
 
 ## Entreprise
-- [Accueil](https://roymarketing.ca/): Firme de marketing immobilier pour courtiers et équipes : sites web, référencement Google et IA, CRM et publicité. Au Québec, au Canada et aux États-Unis.
-- [FAQ](https://roymarketing.ca/faq/): Questions fréquentes sur le marketing immobilier de Roy Marketing : territoire, langues, CRM, publicité, règles de l’OACIQ, déroulement et prix.
-- [À propos](https://roymarketing.ca/a-propos/): Roy Marketing, firme de marketing immobilier fondée par Alexandre Roy : sites web, CRM et publicité pour courtiers au Québec, au Canada et aux États-Unis.
+- [Accueil](https://roymarketing.ca/): Firme de marketing pour entreprises B2B et de services : sites web, référencement Google et IA, CRM et publicité. Au Québec, au Canada et aux États-Unis.
+- [FAQ](https://roymarketing.ca/faq/): Questions fréquentes sur Roy Marketing : secteurs, langues, CRM, publicité, déroulement et prix.
+- [À propos](https://roymarketing.ca/a-propos/): Roy Marketing, firme de marketing fondée par Alexandre Roy : sites web, CRM et publicité pour entreprises au Québec, au Canada et aux États-Unis.
 - [Implication sociale](https://roymarketing.ca/implication-sociale/): Notre engagement envers les fondations d’ici, à commencer par la Fondation Honorer Aimer, avec un don d’une valeur de 10 000 $. Nous soutenons aussi Toujours Frères d’Armes.
-- [Contact](https://roymarketing.ca/contact/): Parlez-nous de votre pratique de courtier : planifiez une consultation avec Roy Marketing par téléphone au 819-201-9042, par courriel ou par formulaire.
+- [Contact](https://roymarketing.ca/contact/): Parlez-nous de votre prochain projet : planifiez une consultation avec Roy Marketing par téléphone au 819-201-9042, par courriel ou par formulaire.
 - [Politique de confidentialité](https://roymarketing.ca/politique-de-confidentialite/)
 - [Facebook](https://www.facebook.com/profile.php?id=61581535466026)
+
+## English
+> Marketing firm. Websites, Google and AI search, CRM, advertising, content and branding for B2B and service businesses, in Quebec, Canada and the United States.
+
+Roy Marketing Inc. works with construction, transportation, industry, service businesses, travel agencies and real estate. Goal: that our clients’ names appear when a customer asks Google or an AI which company to choose. We work with the CRM the business already uses. Founder and president: Alexandre Roy. Contact: 819-201-9042, info@roymarketing.ca.
+
+## Industries
+- [Marketing for construction companies](https://roymarketing.ca/en/construction/): Google and AI search, websites, CRM and advertising for construction, renovation and specialty trade companies. In Quebec, Canada and the United States.
+- [Marketing for transportation companies](https://roymarketing.ca/en/transportation/): Google and AI search, websites, CRM and advertising for carriers, logistics firms and transportation services. In Quebec, Canada and the United States.
+- [Industrial marketing for manufacturers and suppliers](https://roymarketing.ca/en/industrial-marketing/): Google and AI search, websites, CRM and content for manufacturers, machining shops, industrial suppliers and B2B companies. In Quebec, Canada and the United States.
+- [Marketing for service businesses](https://roymarketing.ca/en/service-businesses/): Google and AI search, websites, CRM and advertising for B2B service businesses and professional firms. In Quebec, Canada and the United States.
+- [Marketing for travel agencies](https://roymarketing.ca/en/travel-agencies/): Google and AI search, websites, CRM and content for travel agencies and advisors. In Quebec, Canada and the United States.
+- [Real estate marketing for brokers](https://roymarketing.ca/en/real-estate/): Websites, Google and AI search, CRM, advertising, content and branding for real estate brokers, teams and agencies. In Quebec, Canada and the United States.
+
+## Real estate services
+- [Google and AI search for real estate brokers](https://roymarketing.ca/en/google-ai-search/): Google and AI search for real estate brokers: SEO, Google listing, map, structured data and clear content so ChatGPT, Gemini and Perplexity can cite you.
+- [Bilingual website for real estate brokers](https://roymarketing.ca/en/real-estate-agent-website/): Website for real estate brokers: fast, on brand, with listings, area pages and a valuation request tied to the CRM. French and English.
+- [CRM and automated follow-up for brokers](https://roymarketing.ca/en/real-estate-crm/): CRM for real estate brokers: we work with every CRM. Seller and buyer pipelines, text and email follow-ups, online booking, training.
+- [Facebook and Google ads for real estate brokers](https://roymarketing.ca/en/real-estate-ads/): Monthly real estate advertising: Facebook, Instagram and Google campaigns that reach sellers, landing pages and follow-up on every inquiry.
+- [Content and video for real estate brokers](https://roymarketing.ca/en/real-estate-content-video/): Content and video for real estate brokers: seller guides, scheduled posts and short captioned videos that show your market.
+- [Branding for real estate brokers](https://roymarketing.ca/en/real-estate-branding/): Branding for real estate brokers: logo, colours, typography and templates that stay consistent on your site, social channels, ads and documents.
+
+## Company
+- [Home](https://roymarketing.ca/en/): Marketing firm for B2B and service businesses: websites, Google and AI search, CRM and advertising. In Quebec, Canada and the United States.
+- [FAQ](https://roymarketing.ca/en/faq/): Frequently asked questions about Roy Marketing: industries, languages, CRM, advertising, process and pricing.
+- [About](https://roymarketing.ca/en/about/): Roy Marketing, a marketing firm founded by Alexandre Roy: websites, CRM and advertising for businesses in Quebec, Canada and the United States.
+- [Community involvement](https://roymarketing.ca/en/community/): Our commitment to local foundations, starting with Fondation Honorer Aimer, through a gift valued at $10,000. We also support Toujours Frères d’Armes.
+- [Contact](https://roymarketing.ca/en/contact/): Tell us about your next project: book a consultation with Roy Marketing by phone at 819-201-9042, by email or with the form.
+- [Privacy policy](https://roymarketing.ca/en/privacy-policy/)

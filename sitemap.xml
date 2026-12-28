@@ -2,50 +2,198 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://roymarketing.ca/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/"/>
   </url>
   <url>
+    <loc>https://roymarketing.ca/construction/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/construction/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/construction/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/construction/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/transport/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/transport/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/transportation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/transport/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/marketing-industriel/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/marketing-industriel/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/industrial-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/marketing-industriel/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/entreprises-de-services/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/entreprises-de-services/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/service-businesses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/entreprises-de-services/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/agences-de-voyages/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/agences-de-voyages/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/travel-agencies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/agences-de-voyages/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/immobilier/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/immobilier/"/>
+  </url>
+  <url>
     <loc>https://roymarketing.ca/referencement-google-ia/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/referencement-google-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/google-ai-search/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/referencement-google-ia/"/>
   </url>
   <url>
     <loc>https://roymarketing.ca/site-web-courtier-immobilier/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/site-web-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-agent-website/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/site-web-courtier-immobilier/"/>
   </url>
   <url>
     <loc>https://roymarketing.ca/crm-courtier-immobilier/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/crm-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-crm/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/crm-courtier-immobilier/"/>
   </url>
   <url>
     <loc>https://roymarketing.ca/publicite-courtier-immobilier/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/publicite-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-ads/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/publicite-courtier-immobilier/"/>
   </url>
   <url>
     <loc>https://roymarketing.ca/contenu-video-courtier-immobilier/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/contenu-video-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-content-video/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/contenu-video-courtier-immobilier/"/>
   </url>
   <url>
     <loc>https://roymarketing.ca/image-de-marque-courtier-immobilier/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/image-de-marque-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-branding/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/image-de-marque-courtier-immobilier/"/>
   </url>
   <url>
     <loc>https://roymarketing.ca/faq/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/faq/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/construction/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/construction/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/construction/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/construction/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/transportation/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/transport/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/transportation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/transport/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/industrial-marketing/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/marketing-industriel/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/industrial-marketing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/marketing-industriel/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/service-businesses/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/entreprises-de-services/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/service-businesses/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/entreprises-de-services/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/travel-agencies/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/agences-de-voyages/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/travel-agencies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/agences-de-voyages/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/real-estate/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/immobilier/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/google-ai-search/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/referencement-google-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/google-ai-search/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/referencement-google-ia/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/real-estate-agent-website/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/site-web-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-agent-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/site-web-courtier-immobilier/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/real-estate-crm/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/crm-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-crm/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/crm-courtier-immobilier/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/real-estate-ads/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/publicite-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-ads/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/publicite-courtier-immobilier/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/real-estate-content-video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/contenu-video-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-content-video/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/contenu-video-courtier-immobilier/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/real-estate-branding/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/image-de-marque-courtier-immobilier/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/real-estate-branding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/image-de-marque-courtier-immobilier/"/>
+  </url>
+  <url>
+    <loc>https://roymarketing.ca/en/faq/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://roymarketing.ca/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en-CA" href="https://roymarketing.ca/en/faq/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://roymarketing.ca/faq/"/>
   </url>
 </urlset>
